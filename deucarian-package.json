@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.attacks",
-  "displayName": "Deucarian Attacks",
+  "displayName": "KernKit Attacks",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
