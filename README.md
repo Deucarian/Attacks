@@ -1,4 +1,4 @@
-# Deucarian Attacks
+# KernKit Attacks
 
 ## Typed definition workflow
 
@@ -60,7 +60,7 @@ The caller retains a typed identity, without a reference to the definition asset
 
 ## Game Content Authoring
 
-The package also includes a Unity-facing authoring layer in `Deucarian.Attacks.Authoring` and editor-only Attack, Enemy, and Wave providers for `com.deucarian.game-content-authoring`. Open Deucarian Control Center > Authoring or `Tools/Deucarian/Authoring/Game Content...`; the shared window comes from `com.deucarian.game-content-authoring`, while domain-specific creation and migration logic stays in Attacks.
+The package also includes a Unity-facing authoring layer in `Deucarian.Attacks.Authoring` and editor-only Attack, Enemy, and Wave providers for `com.deucarian.game-content-authoring`. Open KernKits Control Center > Authoring or `Tools/Deucarian/Authoring/Game Content...`; the shared window comes from `com.deucarian.game-content-authoring`, while domain-specific creation and migration logic stays in Attacks.
 
 Those providers are now reusable pack-aware lenses. `Attacks`, `Enemies`, and `Wave / Encounter` inspect matching records from the globally selected pack through immutable typed projection contracts. They retain the stable provider IDs `com.deucarian.attacks.attack`, `com.deucarian.attacks.enemy`, and `com.deucarian.attacks.wave`; the broadened encounter label does not break old Wave registration. External JSON-backed records are clearly read-only and show their owner, source, references, validation, authored common values, and preview fallback. Selecting `Project Content` preserves the existing ScriptableObject create/edit forms and rich asset previews under `Assets/GameContent`.
 
@@ -138,14 +138,14 @@ Do not use this package to take ownership of capabilities outside its `AGENTS.md
 
 ## Quick Start
 
-1. Install the package through Deucarian Package Installer or Unity Package Manager using the URL above.
+1. Install the package through KernKit Package Installer or Unity Package Manager using the URL above.
 2. Let Unity finish resolving packages and compiling assemblies.
 3. Import the `Attacks Minimal` sample if you want a working reference scene or setup.
 4. Start from the package README sections above and the public runtime/editor APIs in this repository.
 
 ## Integrations
 
-Direct Deucarian package dependencies:
+Direct KernKit dependencies:
 
 - `com.deucarian.gameplay-foundation`
 - `com.deucarian.combat`
@@ -170,7 +170,7 @@ git diff --check
 
 ## Troubleshooting
 
-- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required Deucarian dependencies are installed.
+- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required KernKit dependencies are installed.
 - Unity compile errors after install: let Package Manager finish resolving dependencies, then check asmdef references against `package.json` dependencies.
 - Behavior appears to belong in another package: consult `AGENTS.md` and the Package Registry governance docs before moving or duplicating code.
 
